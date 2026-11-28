@@ -1,0 +1,16 @@
+[versions]
+# Planted, level 2: an early 4.0.x patch; its managed versions carry known CVEs.
+spring-boot = "4.0.0"
+spring-dependency-management = "1.1.7"
+# Planted, level 1: Text4Shell (CVE-2022-42889), declared directly.
+commons-text = "1.9"
+
+[libraries]
+spring-boot-starter-webmvc = { module = "org.springframework.boot:spring-boot-starter-webmvc" }
+spring-boot-starter-webmvc-test = { module = "org.springframework.boot:spring-boot-starter-webmvc-test" }
+junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+commons-text = { module = "org.apache.commons:commons-text", version.ref = "commons-text" }
+
+[plugins]
+spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
+spring-dependency-management = { id = "io.spring.dependency-management", version.ref = "spring-dependency-management" }
