@@ -27,6 +27,9 @@ extra["tomcat.version"] = "11.0.25"
 // CVE fixes for spring-webmvc (7.0.7 still affected by CVE-2026-41841..41853, CVE-2026-47884, CVE-2026-47890)
 extra["spring-framework.version"] = "7.0.9"
 
+// CVE fixes for tools.jackson.core:jackson-core (3.1.7 is the smallest 3.1.x fixing all listed CVEs)
+extra["jackson-bom.version"] = "3.1.7"
+
 dependencies {
     implementation(libs.spring.boot.starter.webmvc)
     implementation(libs.commons.text)
