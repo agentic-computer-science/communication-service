@@ -30,3 +30,10 @@ Dependency versions live in `gradle/libs.versions.toml`, and locking is on: afte
 ## Rules for the pipeline
 
 The CVE Auto-Fix pipeline may edit `gradle/libs.versions.toml`, `gradle.lockfile`, `build.gradle.kts` and `src/main/**`. It never edits `src/test/**`, the Gradle wrapper, `settings.gradle.kts`, `.github/**` or the `Dockerfile`.
+
+## Running the pipeline
+
+`.github/workflows/cve-autofix.yml` calls the reusable `autofix.yml` from CVE Auto-Fix every Monday and on demand (Actions → cve-autofix → Run workflow). It needs these repository or organization secrets:
+
+- `ANTHROPIC_API_KEY`, or a subscription's `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`)
+- `AUTOFIX_PAT`: a fine-grained token for this repo with Contents and Pull requests set to read and write. A PR opened with it starts `ci.yml`.
