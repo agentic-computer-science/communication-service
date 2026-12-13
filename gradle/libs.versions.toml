@@ -1,6 +1,6 @@
 [versions]
 # Planted, level 2: an early 4.0.x patch; its managed versions carry known CVEs.
-spring-boot = "4.0.0"
+spring-boot = "4.0.6"
 spring-dependency-management = "1.1.7"
 # Planted, level 1: Text4Shell (CVE-2022-42889), declared directly.
 commons-text = "1.10.0"
