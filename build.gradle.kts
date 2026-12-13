@@ -24,6 +24,9 @@ dependencyLocking {
 // CVE fixes for tomcat-embed-core (smallest 11.0.x fixing all listed CVEs)
 extra["tomcat.version"] = "11.0.25"
 
+// CVE fixes for spring-webmvc (7.0.7 still affected by CVE-2026-41841..41853, CVE-2026-47884, CVE-2026-47890)
+extra["spring-framework.version"] = "7.0.9"
+
 dependencies {
     implementation(libs.spring.boot.starter.webmvc)
     implementation(libs.commons.text)
