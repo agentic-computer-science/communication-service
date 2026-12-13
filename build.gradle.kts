@@ -23,6 +23,9 @@ extra["tomcat.version"] = "11.0.25"
 // Override Spring Boot's managed Spring Framework version to fix spring-webmvc CVEs
 extra["spring-framework.version"] = "7.0.9"
 
+// Override Spring Boot's managed Jackson 3 BOM version to fix jackson-core CVEs
+extra["jackson-bom.version"] = "3.1.7"
+
 dependencyLocking {
     lockAllConfigurations()
 }
