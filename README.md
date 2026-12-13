@@ -33,7 +33,4 @@ The CVE Auto-Fix pipeline may edit `gradle/libs.versions.toml`, `gradle.lockfile
 
 ## Running the pipeline
 
-`.github/workflows/cve-autofix.yml` calls the reusable `autofix.yml` from CVE Auto-Fix every Monday and on demand (Actions → cve-autofix → Run workflow). It needs these repository or organization secrets:
-
-- `ANTHROPIC_API_KEY`, or a subscription's `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`)
-- `AUTOFIX_PAT`: a fine-grained token for this repo with Contents and Pull requests set to read and write. A PR opened with it starts `ci.yml`.
+CVE Auto-Fix runs centrally from [leonalessio-acs-project](https://github.com/agentic-computer-science/leonalessio-acs-project): its `autofix.yml` workflow scans this service, fixes what it can and opens a PR here. This repo needs no pipeline workflow or secrets. The PR is opened with a token, so `ci.yml` runs on it as on any other PR.
