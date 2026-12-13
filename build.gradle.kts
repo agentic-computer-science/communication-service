@@ -20,6 +20,9 @@ repositories {
 // Override Spring Boot's managed Tomcat version to fix tomcat-embed-core CVEs
 extra["tomcat.version"] = "11.0.25"
 
+// Override Spring Boot's managed Spring Framework version to fix spring-webmvc CVEs
+extra["spring-framework.version"] = "7.0.9"
+
 dependencyLocking {
     lockAllConfigurations()
 }
