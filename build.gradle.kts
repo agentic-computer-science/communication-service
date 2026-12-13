@@ -30,6 +30,9 @@ extra["spring-framework.version"] = "7.0.9"
 // CVE fixes for tools.jackson.core:jackson-core (3.1.7 is the smallest 3.1.x fixing all listed CVEs)
 extra["jackson-bom.version"] = "3.1.7"
 
+// CVE fix for log4j-api (CVE-2026-49844, smallest 2.25.x fix)
+extra["log4j2.version"] = "2.25.5"
+
 dependencies {
     implementation(libs.spring.boot.starter.webmvc)
     implementation(libs.commons.text)
