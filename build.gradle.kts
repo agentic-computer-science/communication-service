@@ -17,6 +17,9 @@ repositories {
     mavenCentral()
 }
 
+// Override Spring Boot's managed Tomcat version for tomcat-embed-core CVEs (fixed in 11.0.25)
+extra["tomcat.version"] = "11.0.25"
+
 dependencyLocking {
     lockAllConfigurations()
 }
