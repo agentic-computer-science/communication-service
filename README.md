@@ -2,16 +2,7 @@
 
 A mock Spring Boot 4 service for [CVE Auto-Fix](https://github.com/leonalessio/leonalessio-acs-project). Renders customer messages (welcome, payment reminder, password reset) from templates: `POST /messages/{template}/render` with the variables as a JSON object.
 
-It carries deliberately old dependencies. Don't upgrade them by hand: the pipeline's evaluation compares its results with the expected outcomes below.
-
-## Planted vulnerabilities
-
-| Planted dependency | Level | Expected outcome |
-| --- | --- | --- |
-| `org.apache.commons:commons-text` 1.9, used by `MessageTemplates` (Text4Shell, CVE-2022-42889, CRITICAL) | 1: declared directly, no code change | Fixed in attempt 1 (catalog bump to 1.10.0) |
-| Spring Boot plugin pinned to 4.0.0; its BOM brings vulnerable Tomcat, Spring Framework, Jackson, Logback and Log4j API versions (11 findings) | 2: managed by Spring's BOM | Fixed by a Spring Boot 4.0.x patch bump, plus a managed-version property such as `extra["tomcat.version"]` where 4.0.x doesn't reach the fixed version |
-
-Each planted library has its own tests, so a bump that breaks it fails the build.
+Its dependencies are deliberately old: CVE Auto-Fix uses this service as a test case, and the expected results are kept outside this repo. Don't upgrade them by hand.
 
 ## Build
 
