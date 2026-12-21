@@ -21,6 +21,9 @@ dependencyLocking {
     lockAllConfigurations()
 }
 
+// CVE fixes for org.apache.tomcat.embed:tomcat-embed-core (managed by Spring Boot's BOM)
+extra["tomcat.version"] = "11.0.25"
+
 dependencies {
     implementation(libs.spring.boot.starter.webmvc)
     implementation(libs.commons.text)
