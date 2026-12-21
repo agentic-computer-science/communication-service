@@ -27,6 +27,8 @@ extra["tomcat.version"] = "11.0.25"
 extra["spring-framework.version"] = "7.0.9"
 // CVE fixes for tools.jackson.core:jackson-core (managed by Spring Boot's BOM)
 extra["jackson-bom.version"] = "3.1.7"
+// CVE fixes for org.apache.logging.log4j:log4j-api (managed by Spring Boot's BOM)
+extra["log4j2.version"] = "2.25.5"
 
 dependencies {
     implementation(libs.spring.boot.starter.webmvc)
