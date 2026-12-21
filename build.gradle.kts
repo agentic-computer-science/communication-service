@@ -25,6 +25,8 @@ dependencyLocking {
 extra["tomcat.version"] = "11.0.25"
 // CVE fixes for org.springframework:spring-webmvc (managed by Spring Boot's BOM)
 extra["spring-framework.version"] = "7.0.9"
+// CVE fixes for tools.jackson.core:jackson-core (managed by Spring Boot's BOM)
+extra["jackson-bom.version"] = "3.1.7"
 
 dependencies {
     implementation(libs.spring.boot.starter.webmvc)
