@@ -27,6 +27,9 @@ extra["tomcat.version"] = "11.0.29"
 // Spring Boot 4.0.6 manages Spring Framework at 7.0.7; 7.0.9 is the smallest fixed release covering the spring-webmvc CVEs still reported.
 extra["spring-framework.version"] = "7.0.9"
 
+// Spring Boot 4.0.6 manages Jackson (jackson-bom) at 3.1.2; 3.1.4 still left CVE-2026-89407 and CVE-2026-89425 flagged on rescan, so 3.1.7 is the next fixed 3.1.x release.
+extra["jackson-bom.version"] = "3.1.7"
+
 dependencies {
     implementation(libs.spring.boot.starter.webmvc)
     implementation(libs.commons.text)
