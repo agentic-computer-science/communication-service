@@ -30,6 +30,9 @@ extra["spring-framework.version"] = "7.0.9"
 // Spring Boot 4.0.6 manages Jackson (jackson-bom) at 3.1.2; 3.1.4 still left CVE-2026-89407 and CVE-2026-89425 flagged on rescan, so 3.1.7 is the next fixed 3.1.x release.
 extra["jackson-bom.version"] = "3.1.7"
 
+// Spring Boot 4.0.6 manages log4j (log4j-bom) at 2.25.4; 2.25.5 is the smallest fixed 2.25.x release covering CVE-2026-49844.
+extra["log4j2.version"] = "2.25.5"
+
 dependencies {
     implementation(libs.spring.boot.starter.webmvc)
     implementation(libs.commons.text)
