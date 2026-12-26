@@ -20,6 +20,7 @@ repositories {
 extra["tomcat.version"] = "11.0.29"
 extra["spring-framework.version"] = "7.0.9"
 extra["jackson-bom.version"] = "3.1.7"
+extra["log4j2.version"] = "2.25.5"
 
 dependencyLocking {
     lockAllConfigurations()
