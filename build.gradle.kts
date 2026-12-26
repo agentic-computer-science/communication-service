@@ -26,6 +26,9 @@ extra["spring-framework.version"] = "7.0.9"
 // Override Spring Boot-managed Jackson 3 to fix CVEs in tools.jackson.core:jackson-core
 extra["jackson-bom.version"] = "3.1.7"
 
+// Override Spring Boot-managed Log4j to fix CVE-2026-49844 in log4j-api
+extra["log4j2.version"] = "2.25.5"
+
 dependencyLocking {
     lockAllConfigurations()
 }
