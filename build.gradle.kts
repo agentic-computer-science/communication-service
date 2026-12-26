@@ -21,6 +21,9 @@ dependencyLocking {
     lockAllConfigurations()
 }
 
+// Spring Boot 4.0.0 manages Tomcat at 11.0.14; 11.0.29 is the newest fixed 11.x release in the scan results.
+extra["tomcat.version"] = "11.0.29"
+
 dependencies {
     implementation(libs.spring.boot.starter.webmvc)
     implementation(libs.commons.text)
