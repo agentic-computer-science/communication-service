@@ -1,7 +1,7 @@
 [versions]
-spring-boot = "4.0.0"
+spring-boot = "4.0.7"
 spring-dependency-management = "1.1.7"
-commons-text = "1.9"
+commons-text = "1.10.0"
 
 [libraries]
 spring-boot-starter-webmvc = { module = "org.springframework.boot:spring-boot-starter-webmvc" }
