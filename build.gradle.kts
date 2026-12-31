@@ -13,6 +13,7 @@ java {
     }
 }
 
+// Fix CVE-2026-118028 and related vulnerabilities in tomcat-embed-core
 repositories {
     mavenCentral()
 }
@@ -24,6 +25,9 @@ dependencyLocking {
 dependencies {
     implementation(libs.spring.boot.starter.webmvc)
     implementation(libs.commons.text)
+    implementation("org.apache.tomcat.embed:tomcat-embed-core:11.0.29")
+    implementation("org.apache.tomcat.embed:tomcat-embed-el:11.0.29")
+    implementation("org.apache.tomcat.embed:tomcat-embed-websocket:11.0.29")
     testImplementation(libs.spring.boot.starter.webmvc.test)
     testRuntimeOnly(libs.junit.platform.launcher)
 }
