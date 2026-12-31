@@ -36,6 +36,7 @@ dependencies {
         implementation("org.springframework:spring-beans:7.0.9")
         implementation("org.springframework:spring-expression:7.0.9")
     }
+    implementation("org.apache.logging.log4j:log4j-api:2.25.5")
     implementation("org.apache.tomcat.embed:tomcat-embed-core:11.0.29")
     implementation("org.apache.tomcat.embed:tomcat-embed-el:11.0.29")
     implementation("org.apache.tomcat.embed:tomcat-embed-websocket:11.0.29")
